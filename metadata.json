@@ -1,0 +1,6 @@
+{
+  "name": "Your Own AI",
+  "description": "An interactive full-stack learning platform showing how MCP, Vector Databases, and Gemini RAG pipelines process documents and perform semantic queries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
