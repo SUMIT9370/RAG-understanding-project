@@ -89457,6 +89457,123 @@
   ],
   "logs": [
     {
+      "id": "log-1780032076916-pyixw1rqc",
+      "timestamp": "2026-05-29T05:21:16.916Z",
+      "type": "system",
+      "message": "Successfully processed RAG explanation with secondary fallback model 'gemini-3.1-flash-lite'."
+    },
+    {
+      "id": "log-1780032074366-19igugsvw",
+      "timestamp": "2026-05-29T05:21:14.366Z",
+      "type": "system",
+      "message": "Connecting to secondary Gemini LLM: 'gemini-3.1-flash-lite'..."
+    },
+    {
+      "id": "log-1780032074285-wbz8744u5",
+      "timestamp": "2026-05-29T05:21:14.285Z",
+      "type": "system",
+      "message": "Primary model 'gemini-3.5-flash' experienced high demand or limitation: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash\\nPlease retry in 44.899314552s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.5-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"44s\"}]}}. Cascading to secondary fallback model..."
+    },
+    {
+      "id": "log-1780032073231-haixcjtpy",
+      "timestamp": "2026-05-29T05:21:13.232Z",
+      "type": "system",
+      "message": "Connecting to server-side Gemini LLM: 'gemini-3.5-flash'..."
+    },
+    {
+      "id": "log-1780032073094-ho07d7qw9",
+      "timestamp": "2026-05-29T05:21:13.094Z",
+      "type": "system",
+      "message": "Assembling custom RAG LLM ground prompt with fetched chunks context."
+    },
+    {
+      "id": "log-1780032072956-x5erdpkwf",
+      "timestamp": "2026-05-29T05:21:12.956Z",
+      "type": "rag_retrieve",
+      "message": "Math Cosine similarity retrieval phase complete.",
+      "details": "Found 3 context match candidates. Top score similarities: [0.000, 0.000, 0.000]"
+    },
+    {
+      "id": "log-1780032072809-wu33iilis",
+      "timestamp": "2026-05-29T05:21:12.809Z",
+      "type": "rag_retrieve",
+      "message": "Triggered RAG Semantic search for query: \"hi\""
+    },
+    {
+      "id": "log-1780032057658-osvapkihs",
+      "timestamp": "2026-05-29T05:20:57.658Z",
+      "type": "system",
+      "message": "Successfully processed RAG explanation with secondary fallback model 'gemini-3.1-flash-lite'."
+    },
+    {
+      "id": "log-1780032055015-h56mqzl7e",
+      "timestamp": "2026-05-29T05:20:55.015Z",
+      "type": "system",
+      "message": "Connecting to secondary Gemini LLM: 'gemini-3.1-flash-lite'..."
+    },
+    {
+      "id": "log-1780032054867-5xlns9kn3",
+      "timestamp": "2026-05-29T05:20:54.867Z",
+      "type": "system",
+      "message": "Primary model 'gemini-3.5-flash' experienced high demand or limitation: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash\\nPlease retry in 3.877067771s.\",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://ai.google.dev/gemini-api/docs/rate-limits\"}]},{\"@type\":\"type.googleapis.com/google.rpc.QuotaFailure\",\"violations\":[{\"quotaMetric\":\"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\"quotaId\":\"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\"quotaDimensions\":{\"location\":\"global\",\"model\":\"gemini-3.5-flash\"},\"quotaValue\":\"20\"}]},{\"@type\":\"type.googleapis.com/google.rpc.RetryInfo\",\"retryDelay\":\"3s\"}]}}. Cascading to secondary fallback model..."
+    },
+    {
+      "id": "log-1780032053967-o4mnrfmrv",
+      "timestamp": "2026-05-29T05:20:53.967Z",
+      "type": "system",
+      "message": "Connecting to server-side Gemini LLM: 'gemini-3.5-flash'..."
+    },
+    {
+      "id": "log-1780032053804-a5ohk3s83",
+      "timestamp": "2026-05-29T05:20:53.805Z",
+      "type": "system",
+      "message": "Assembling custom RAG LLM ground prompt with fetched chunks context."
+    },
+    {
+      "id": "log-1780032053656-oa4i1w9ru",
+      "timestamp": "2026-05-29T05:20:53.656Z",
+      "type": "rag_retrieve",
+      "message": "Math Cosine similarity retrieval phase complete.",
+      "details": "Found 3 context match candidates. Top score similarities: [0.000, 0.000, 0.000]"
+    },
+    {
+      "id": "log-1780032053501-szzb0zgu9",
+      "timestamp": "2026-05-29T05:20:53.501Z",
+      "type": "rag_retrieve",
+      "message": "Triggered RAG Semantic search for query: \"hi\""
+    },
+    {
+      "id": "log-1780032042067-z6mnxzsop",
+      "timestamp": "2026-05-29T05:20:42.067Z",
+      "type": "system",
+      "message": "Gemini LLM returned high-fidelity custom RAG explanation using 'gemini-3.5-flash'."
+    },
+    {
+      "id": "log-1780032032940-86o2ro22w",
+      "timestamp": "2026-05-29T05:20:32.940Z",
+      "type": "system",
+      "message": "Connecting to server-side Gemini LLM: 'gemini-3.5-flash'..."
+    },
+    {
+      "id": "log-1780032032712-mnnukni1d",
+      "timestamp": "2026-05-29T05:20:32.713Z",
+      "type": "system",
+      "message": "Assembling custom RAG LLM ground prompt with fetched chunks context."
+    },
+    {
+      "id": "log-1780032032491-og91jsw29",
+      "timestamp": "2026-05-29T05:20:32.491Z",
+      "type": "rag_retrieve",
+      "message": "Math Cosine similarity retrieval phase complete.",
+      "details": "Found 3 context match candidates. Top score similarities: [0.154, 0.144, 0.107]"
+    },
+    {
+      "id": "log-1780032032225-groizxjr5",
+      "timestamp": "2026-05-29T05:20:32.226Z",
+      "type": "rag_retrieve",
+      "message": "Triggered RAG Semantic search for query: \"hi who is sumit\""
+    },
+    {
       "id": "log-1779994157222-0v5yq9vz3",
       "timestamp": "2026-05-28T18:49:17.222Z",
       "type": "system",
